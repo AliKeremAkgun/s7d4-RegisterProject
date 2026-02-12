@@ -126,7 +126,7 @@ let regex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@.#$!%*?&])[A-Za-z\d@.#$!%*?&]
     />
     {errors.soyad && <FormFeedback data-cy="error-message">{errorMessages.soyad}</FormFeedback>}
   </FormGroup>
-    
+    {/* Email alanı */}
     <FormGroup>
     <Label for="email">
       Email:
