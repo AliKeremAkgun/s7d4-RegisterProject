@@ -143,6 +143,7 @@ let regex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@.#$!%*?&])[A-Za-z\d@.#$!%*?&]
     />
     {errors.email && <FormFeedback data-cy="error-message">{errorMessages.email}</FormFeedback>}
   </FormGroup>
+  {/* Password alanı */}
   <FormGroup>
     <Label for="password">
       Password
