@@ -159,12 +159,13 @@ let regex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@.#$!%*?&])[A-Za-z\d@.#$!%*?&]
     />
     {errors.password && <FormFeedback data-cy="error-message">{errorMessages.password}</FormFeedback>}
   </FormGroup>
-  
+  {/* Button alanı */}
   <Button disabled={!isValid} data-cy="submit-button">
     Kayıt Ol
   </Button>
             </Form>
         </CardBody>
+
         {id && <CardFooter data-cy="response-message">
             ID: {id}
         </CardFooter>}
